@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TCP_Demo.Client/TCP_Demo.Client.csproj" />
+  <Project Path="TCP_Demo.Server/TCP_Demo.Server.csproj" />
+</Solution>
